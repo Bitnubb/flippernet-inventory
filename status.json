@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "lastCheckedAt": "2026-12-07T00:14:19.177929Z",
+  "lastCheckedAt": "2026-12-07T08:08:03.611714Z",
   "revision": 588,
   "inventoryGeneratedAt": "2026-11-25T14:45:58.405Z",
   "inventorySha": "f870cc46bd83299bd7e0f79a801442eecaac59c8",
@@ -24,5 +24,5 @@
       }
     }
   },
-  "workflowRunUrl": "https://github.com/Bitnubb/flippernet-inventory/actions/runs/47721032102"
+  "workflowRunUrl": "https://github.com/Bitnubb/flippernet-inventory/actions/runs/47777558464"
 }
